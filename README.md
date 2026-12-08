@@ -16,6 +16,7 @@
 
 - [ワイヤーフレーム](docs/wireframe.png)
 - [ER図](docs/er-diagram.png)
+- [ワークフロー図](docs/workflow.png)
 
 ## 機能一覧
 
