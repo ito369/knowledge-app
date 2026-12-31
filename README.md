@@ -7,8 +7,7 @@
 必要な情報を効率的に振り返ることを目的としています。
 
 ## サイトイメージ
-![[アプリ画面](https://github.com/ito369/knowledge-app/blob/b965b67e47cf757d601f7d22be0da3e8fbfaf6c0/docs/%E3%82%A2%E3%83%95%E3%82%9A%E3%83%AA%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%98%E3%82%9A%E3%83%BC%E3%82%B7%E3%82%99%E7%94%BB%E5%83%8F.png)](?raw=true）
-
+![[アプリ画面](https://github.com/ito369/knowledge-app/blob/b965b67e47cf757d601f7d22be0da3e8fbfaf6c0/docs/%E3%82%A2%E3%83%95%E3%82%9A%E3%83%AA%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%98%E3%82%9A%E3%83%BC%E3%82%B7%E3%82%99%E7%94%BB%E5%83%8F.png)](?raw=true)
 
 ## サイトURL
 
