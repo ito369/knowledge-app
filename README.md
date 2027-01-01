@@ -39,6 +39,7 @@ https://skilltrace-app.vercel.app/
 ⚫︎新人デザイナーや教育担当者
 
 ## 設計ドキュメント
+
 ⚫︎[ワイヤーフレーム](docs/wireframe.png)
 ⚫︎ [ER図](docs/er-diagram.png)
 ⚫︎ [ワークフロー図](docs/workflow.png)
@@ -46,6 +47,7 @@ https://skilltrace-app.vercel.app/
 ## 機能一覧
 
 ### ユーザー管理機能
+
 ⚫︎ユーザー新規登録
 ⚫︎ログイン
 ⚫︎ログアウト
@@ -53,12 +55,14 @@ https://skilltrace-app.vercel.app/
 ⚫︎プロフィール編集
 
 ### AI対話機能
+
 ⚫︎AIとのチャットによる経験・ノウハウの深掘り
 ⚫︎対話を通じた知識や判断基準の言語化
 ⚫︎対話内容の整理・要約
 ⚫︎ナレッジカードの生成
 
 ### ナレッジ管理機能
+
 ⚫︎ナレッジード新規登録・保存
 ⚫︎ナレッジード一覧表示
 ⚫︎ナレッジード詳細表示
@@ -69,6 +73,7 @@ https://skilltrace-app.vercel.app/
 ⚫︎カテゴリーによる絞り込み
 
 ### セキュリティ・アクセス制御
+
 ⚫︎Supabase Authによるユーザー認証
 ⚫︎未認証ユーザーのアクセス制限
 ⚫︎RLSによるデータへのアクセス制御
@@ -76,6 +81,7 @@ https://skilltrace-app.vercel.app/
 ⚫︎本人以外による編集・削除の制限
 
 ### データ整合性・エラー処理
+
 ⚫︎入力値のバリデーション
 ⚫︎ナレッジカードの二重保存防止
 ⚫︎削除時の確認ダイアログ
@@ -83,6 +89,7 @@ https://skilltrace-app.vercel.app/
 ⚫︎保存・削除後の一覧表示の更新
 
 ## 使用技術
+
 ⚫︎フロントエンド：Next.js / TypeScript
 ⚫︎バックエンド：Next.js / Server Actions
 ⚫︎データベース：Supabase（PostgreSQL）
@@ -94,9 +101,28 @@ https://skilltrace-app.vercel.app/
 ⚫︎デプロイ：Vercel 
 
 ## 使用した生成AIとその用途
+
 ⚫︎v0：アプリのモック作成・UI構築
 ⚫︎ChatGPTCodex要件定義・設計・技術調査の支援
 ⚫︎Codex：ローカル環境でのコードの修正相談
+
+## テスト・修正の設計及び実施書
+
+アプリの品質を確保するため、単体テスト、結合・総合テストを実施しました。
+
+ [テスト・修正の設計及び実施書](URL)
+
+ ## CI・コード品質管理
+
+GitHub Actionsを利用したコード品質管理を行っています。
+
+ [GitHub Actions実行結果](実行結果のURL)
+ 
+ ## アプリの改善案
+
+今後の機能拡充やユーザビリティの向上に向けた
+改善案をまとめています。
+ [アプリの改善案](URL)
 
 ## 開発状況
 
