@@ -110,19 +110,9 @@ https://skilltrace-app.vercel.app/
 
 アプリの品質を確保するため、単体テスト、結合・総合テストを実施しました。
 
- [テスト・修正の設計及び実施書](URL)
+ [テスト・修正の設計及び実施書](https://docs.google.com/spreadsheets/d/1w8AE3y4rVk-qn1fCjONDH6dx5KJP9FJye9YN3msJSj4/edit?gid=0#gid=0
 
- ## CI・コード品質管理
-
-GitHub Actionsを利用したコード品質管理を行っています。
-
- [GitHub Actions実行結果](実行結果のURL)
- 
- ## アプリの改善案
-
-今後の機能拡充やユーザビリティの向上に向けた
-改善案をまとめています。
- [アプリの改善案](URL)
+https://docs.google.com/spreadsheets/d/1w8AE3y4rVk-qn1fCjONDH6dx5KJP9FJye9YN3msJSj4/edit?gid=753608954#gid=753608954)
 
 ## 開発状況
 
