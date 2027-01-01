@@ -91,8 +91,12 @@ https://skilltrace-app.vercel.app/
 ⚫︎バージョン管理：Git / GitHub
 ⚫︎画面設計：Figma
 ⚫︎ER図作成：draw.io
-⚫︎開発支援：v0 
 ⚫︎デプロイ：Vercel 
+
+## 使用した生成AIとその用途
+⚫︎v0：アプリのモック作成・UI構築
+⚫︎ChatGPTCodex要件定義・設計・技術調査の支援
+⚫︎Codex：ローカル環境でのコードの修正相談
 
 ## 開発状況
 
