@@ -112,8 +112,6 @@ https://skilltrace-app.vercel.app/
 
  [テスト・修正の設計及び実施書](https://docs.google.com/spreadsheets/d/1w8AE3y4rVk-qn1fCjONDH6dx5KJP9FJye9YN3msJSj4/edit?gid=0#gid=0
 
-https://docs.google.com/spreadsheets/d/1w8AE3y4rVk-qn1fCjONDH6dx5KJP9FJye9YN3msJSj4/edit?gid=753608954#gid=753608954)
-
 ## 開発状況
 
 ✅ 公開中（本番環境にデプロイ済み）
